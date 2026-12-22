@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Luxe Designs Studio — custom digital designs, invitations, flyers and social media graphics.">
+<title>Luxe Designs Studio | Custom Digital Designs</title>
+<style>
+:root{--black:#090909;--panel:#141414;--gold:#d6b46a;--gold2:#f0d99a;--cream:#f7f1e5;--muted:#bdb7aa}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--black);color:var(--cream);font-family:Georgia,'Times New Roman',serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,90%);margin:auto}
+header{position:sticky;top:0;background:rgba(9,9,9,.94);backdrop-filter:blur(10px);border-bottom:1px solid #302719;z-index:5}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-size:19px;letter-spacing:2px;color:var(--gold2)}.logo small{display:block;font:10px Arial,sans-serif;letter-spacing:4px;color:var(--muted);margin-top:5px}
+.links{display:flex;gap:25px;font:12px Arial,sans-serif;letter-spacing:1px;text-transform:uppercase;color:#e8dfcd}.links a:hover{color:var(--gold2)}
+.menu{display:none;background:none;border:1px solid #66532e;color:var(--gold2);padding:9px 12px}
+.hero{min-height:590px;display:grid;place-items:center;text-align:center;position:relative;overflow:hidden;border-bottom:1px solid #302719;background:radial-gradient(ellipse at 50% 40%,#302514 0%,#15110b 35%,#090909 72%)}
+.hero:before,.hero:after{content:"";position:absolute;width:260px;height:260px;border:1px solid #a98743;transform:rotate(45deg);opacity:.22}
+.hero:before{left:-150px;top:100px}.hero:after{right:-150px;bottom:40px}
+.hero-inner{position:relative;z-index:1;padding:80px 0}.eyebrow{font:11px Arial,sans-serif;letter-spacing:5px;text-transform:uppercase;color:var(--gold)}
+h1{font-size:clamp(46px,8vw,86px);line-height:.98;font-weight:400;margin:22px 0;color:var(--cream)}
+h1 span{color:var(--gold2);font-style:italic}.hero p{font:15px/1.8 Arial,sans-serif;color:var(--muted);max-width:560px;margin:25px auto 32px}
+.btn{display:inline-block;padding:15px 25px;background:var(--gold);color:#15110b;font: bold 11px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;border:1px solid var(--gold);cursor:pointer}
+.btn:hover{background:var(--gold2)}.btn.outline{background:transparent;color:var(--gold2)}
+section{padding:82px 0}.section-head{text-align:center;margin-bottom:42px}.section-head h2{font-size:42px;font-weight:400;margin:12px 0}.section-head p{font:14px/1.7 Arial,sans-serif;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--panel);border:1px solid #332a1b;padding:28px;min-height:230px;display:flex;flex-direction:column}
+.card .symbol{font-size:30px;color:var(--gold);margin-bottom:22px}.card h3{font-size:23px;font-weight:400;margin:0 0 10px}.card p{font:13px/1.7 Arial,sans-serif;color:var(--muted);flex:1}.price{color:var(--gold2);font-size:20px;margin-top:18px}
+.band{background:#100e0a;border-top:1px solid #302719;border-bottom:1px solid #302719}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}.step{border-top:1px solid var(--gold);padding-top:20px}.step b{font:11px Arial,sans-serif;color:var(--gold);letter-spacing:2px}.step h3{font-size:22px;font-weight:400}.step p{font:13px/1.7 Arial,sans-serif;color:var(--muted)}
+.portfolio{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.sample{aspect-ratio:4/5;background:linear-gradient(145deg,#292015,#090909);border:1px solid #6e572c;display:grid;place-items:center;text-align:center;padding:20px;position:relative;overflow:hidden}.sample:before{content:"";position:absolute;inset:12px;border:1px solid #a98743;opacity:.7}.sample strong{font-size:clamp(20px,3vw,30px);font-weight:400;color:var(--gold2);position:relative}.sample small{display:block;font:10px Arial,sans-serif;letter-spacing:3px;color:var(--cream);margin-top:12px;position:relative}
+form{max-width:650px;margin:auto;background:var(--panel);border:1px solid #332a1b;padding:30px}
+label{display:block;font:11px Arial,sans-serif;letter-spacing:1px;text-transform:uppercase;color:var(--gold2);margin:16px 0 8px}
+input,select,textarea{width:100%;padding:13px;background:#090909;border:1px solid #514126;color:var(--cream);font:14px Arial,sans-serif;border-radius:0}
+textarea{min-height:110px;resize:vertical}.note{font:12px/1.6 Arial,sans-serif;color:var(--muted);margin-top:15px}
+#preview{display:none;margin-top:18px;padding:18px;border:1px solid var(--gold);font:13px/1.7 Arial,sans-serif;white-space:pre-wrap}
+footer{padding:35px 0;border-top:1px solid #302719;text-align:center;color:var(--muted);font:12px Arial,sans-serif}
+footer strong{display:block;color:var(--gold2);font:18px Georgia,serif;letter-spacing:2px;margin-bottom:10px}
+@media(max-width:760px){.links{display:none;position:absolute;top:76px;left:0;right:0;background:#090909;padding:22px;flex-direction:column}.links.open{display:flex}.menu{display:block}.grid,.steps,.portfolio{grid-template-columns:1fr}.hero{min-height:520px}section{padding:62px 0}.card{min-height:190px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="logo" href="#home">LUXE DESIGNS STUDIO<small>CREATIVE • CUSTOM • TIMELESS</small></a>
+<button class="menu" id="menuBtn" aria-label="Toggle menu">MENU</button>
+<div class="links" id="navLinks"><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#process">How it works</a><a href="#order">Request a design</a></div>
+</nav></div></header>
+<main>
+<section class="hero" id="home"><div class="hero-inner wrap">
+<div class="eyebrow">A little detail makes a big difference</div>
+<h1>Designs with<br><span>a luxe touch.</span></h1>
+<p>Thoughtful digital designs for celebrations, small businesses and big ideas. Made to feel polished, personal and unforgettable.</p>
+<a class="btn" href="#services">Explore services</a>
+</div></section>
+<section id="services"><div class="wrap">
+<div class="section-head"><div class="eyebrow">What we create</div><h2>Our services</h2><p>Clear starting prices. Final quotes are confirmed before work begins.</p></div>
+<div class="grid">
+<article class="card"><div class="symbol">✧</div><h3>Digital Invitations</h3><p>Birthday celebrations, parties and special announcements with a personal look.</p><div class="price">From $15</div></article>
+<article class="card"><div class="symbol">◇</div><h3>Business Flyers</h3><p>Promotional flyers for events, services, sales and small business announcements.</p><div class="price">From $20</div></article>
+<article class="card"><div class="symbol">✦</div><h3>Social Media Graphics</h3><p>Coordinated posts and story graphics to help a brand look consistent online.</p><div class="price">From $10</div></article>
+<article class="card"><div class="symbol">✧</div><h3>Mini Social Bundle</h3><p>Five matching social media graphics in one coordinated style.</p><div class="price">From $45</div></article>
+<article class="card"><div class="symbol">◇</div><h3>Event Graphics</h3><p>Digital announcements and matching details for showers, gatherings and events.</p><div class="price">From $20</div></article>
+<article class="card"><div class="symbol">✦</div><h3>Custom Design</h3><p>Have another idea? Share the details and request a custom quote.</p><div class="price">Quote required</div></article>
+</div></div></section>
+<section class="band" id="process"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Simple from start to finish</div><h2>How it works</h2><p>A straightforward process keeps every project clear.</p></div>
+<div class="steps">
+<div class="step"><b>01 / REQUEST</b><h3>Tell us your idea</h3><p>Choose a service and describe the design, colors, wording and date you need it by.</p></div>
+<div class="step"><b>02 / CONFIRM</b><h3>Approve the details</h3><p>A parent or guardian helping manage the business confirms the price, timeline and payment arrangements before work starts.</p></div>
+<div class="step"><b>03 / CREATE</b><h3>Receive your design</h3><p>Your design is prepared and delivered digitally after the agreed terms are met.</p></div>
+</div></div></section>
+<section id="portfolio"><div class="wrap">
+<div class="section-head"><div class="eyebrow">A preview of our style</div><h2>Design inspiration</h2><p>These are sample concepts. Replace them with your own original work as your portfolio grows.</p></div>
+<div class="portfolio">
+<div class="sample"><div><strong>You're Invited</strong><small>A GOLDEN CELEBRATION</small></div></div>
+<div class="sample"><div><strong>THE GRAND<br>OPENING</strong><small>YOUR BRAND • YOUR MOMENT</small></div></div>
+<div class="sample"><div><strong>Make It<br>Memorable</strong><small>SOCIAL MEDIA COLLECTION</small></div></div>
+</div></div></section>
+<section class="band" id="order"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Let's create something</div><h2>Request a design</h2><p>Tell us what you're looking for. This demo form prepares a request summary; it does not send or store your information.</p></div>
+<form id="orderForm">
+<label for="service">What do you need?</label>
+<select id="service" required><option value="">Choose a service</option><option>Digital invitation</option><option>Business flyer</option><option>Social media graphics</option><option>Mini social bundle</option><option>Event graphics</option><option>Custom design</option></select>
+<label for="details">Describe your design</label>
+<textarea id="details" maxlength="600" placeholder="Tell us the style, colors, wording and any important details." required></textarea>
+<label for="deadline">When do you need it?</label>
+<select id="deadline"><option>I'm flexible</option><option>Within a week</option><option>Within two weeks</option><option>More than two weeks</option></select>
+<button class="btn" style="margin-top:22px;width:100%" type="submit">Prepare request</button>
+<div class="note">For safety, don't enter your home address, school, personal phone number, passwords or payment details. A parent or guardian should manage customer contact and payment arrangements.</div>
+<div id="preview" aria-live="polite"></div>
+</form></div></section>
+</main>
+<footer><div class="wrap"><strong>LUXE DESIGNS STUDIO</strong>Custom digital designs with a luxe touch.<br><br>© <span id="year"></span> Luxe Designs Studio · A young creative business with parent/guardian support.</div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('navLinks').classList.toggle('open'));
+document.querySelectorAll('#navLinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navLinks').classList.remove('open')));
+document.getElementById('orderForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const service=document.getElementById('service').value;
+ const details=document.getElementById('details').value.trim();
+ const deadline=document.getElementById('deadline').value;
+ const msg=`LUXE DESIGNS STUDIO — DESIGN REQUEST\nService: ${service}\nDetails: ${details}\nTiming: ${deadline}\n\nPlease have a parent/guardian review this request and arrange contact safely.`;
+ const box=document.getElementById('preview');box.textContent=msg;box.style.display='block';
+ const btn=e.target.querySelector('button');btn.textContent='Request summary prepared';
+});
+</script>
+</body></html>
